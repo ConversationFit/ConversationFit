@@ -1,0 +1,70 @@
+.*
+!/.gitignore
+!/ios/.gitignore
+
+/*.md
+!/README.md
+!/ARCHITECTURE.md
+!/THIRD_PARTY_NOTICES.md
+
+build/
+pubspec.lock
+
+android/captures/
+android/local.properties
+android/key.properties
+*.keystore
+*.jks
+# Re-allow the shared, project-committed *debug* keystore (no security
+# impact: release signing uses a separate, uncommitted key).
+!android/keystores/debug.keystore
+
+ios/Pods/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+ios/Runner/GeneratedPluginRegistrant.*
+DerivedData/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+
+assets/models/*.bin
+assets/models/*.tflite
+assets/models/*.gguf
+# Large on-device model formats — always fetched via tools/, never committed.
+assets/models/*.task
+assets/models/*.litertlm
+
+coverage/
+
+Thumbs.db
+*.swp
+*.swo
+*~
+*.iml
+*.ipr
+*.iws
+
+*.local
+*.secret
+
+/tmp/
+/cache/
+/log*/
+*.tmp
+*.tmp.*
+
+# Vendored native plugin build caches (the
+# source is committed; CMake/NDK build outputs are not).
+third_party/**/.cxx/
+third_party/**/build/
+third_party/**/*.o
+third_party/**/*.a
+
+# Derived far-field benchmark audio: regenerate with
+# `dart run tools/make_farfield_clips.dart` (deterministic).
+benchmarks/farfield/*.wav
+
+# Python bytecode caches.
+__pycache__/

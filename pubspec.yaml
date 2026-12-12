@@ -1,0 +1,77 @@
+name: conversationfit
+description: "Privacy-first on-device hearing aid optimisation"
+publish_to: 'none'
+version: 0.2.15+17
+
+environment:
+  sdk: ^3.11.5
+  flutter: '>=3.41.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  record: ^6.2.0
+  permission_handler: ^12.0.1
+  flutter_foreground_task: ^9.2.2
+  # Resolved to the patched local 1.7.0 package by dependency_overrides below.
+  whisper_ggml: ^1.7.0
+  path_provider: ^2.1.4
+  flutter_gemma: ^0.15.0
+  sqflite_common: ^2.5.4
+  # DSP and the difficulty model are pure Dart (fftea and MLP). SQLCipher
+  # and a Keystore-backed key protect the encrypted metadata store.
+  fftea: ^1.5.0
+  sqflite_sqlcipher: ^3.1.0
+  flutter_secure_storage: ^9.2.2
+  # NUI review playback, behind the SnippetPlayer seam.
+  just_audio: ^0.10.6
+  # Silero VAD, used on BOTH paths:
+  #   * review — gates
+  #     whisper segments to detected speech regions, so non-speech (noise /
+  #     silence) produces no transcript text;
+  #   * live capture — every snippet is
+  #     run through the detector BEFORE STT, and a window holding under 2 s of
+  #     speech skips transcription and classification entirely
+  #     (`DetectionEngine.minSpeechForClassify`, wired at
+  #     `detection_engine.dart`'s production factory).
+  # See lib/features/stt/speech_region_detector.dart. Lightweight ONNX Runtime
+  # binding (masicai, MIT) that pulls the standard
+  # com.microsoft.onnxruntime:onnxruntime-android Maven AAR at BUILD time only
+  # — never at runtime. The model is the bundled asset declared under
+  # `flutter:` below.
+  flutter_onnxruntime: ^1.8.3
+  # Daily turn-on reminder (inexact, local schedule) and one-off hints-ready
+  # notification. flutter_local_notifications is BSD-3-Clause; its timezone
+  # dependency is BSD-2-Clause and builds the schedule as a TZDateTime.
+  flutter_local_notifications: 22.3.1
+  timezone: 0.11.1
+
+# Use the vendored plugin's UTF-8-safe native serializer. Native code is
+# compiled from source during the app build.
+# See third_party/whisper_ggml/android/src/whisper/main.cpp.
+dependency_overrides:
+  whisper_ggml:
+    path: third_party/whisper_ggml
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  # Host-VM backend for the analysis-store logic tests (plain sqlite3;
+  # the SQLCipher encryption assertion runs as an emulator integration test).
+  sqflite_common_ffi: ^2.3.3
+
+flutter:
+  uses-material-design: true
+  # Silero VAD model (live gate
+  # 75a2340): loaded on-device from this bundled asset for speech-region
+  # gating on the review AND live-capture paths — never downloaded. Bundle
+  # ONLY this one explicit file, not the
+  # whole assets/models/ dir, so no staged whisper/gemma model is ever pulled
+  # into the APK. ~2.33 MB, MIT, from snakers4/silero-vad
+  # (src/silero_vad/data/silero_vad.onnx); provenance + SHA-256 recorded in
+  # assets/models/silero_vad.onnx.PROVENANCE.txt.
+  assets:
+    - assets/models/silero_vad.onnx
