@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     just_audio's Android StreamAudioSource plumbing (backing our in-RAM
+     BufferReplayPlayer — see lib/features/nuis/buffer_replay_player.dart)
+     serves the frozen
+     flag-review snapshot to ExoPlayer through a local HTTP proxy bound to
+     127.0.0.1/localhost. Android 9+ (API 28+) blocks cleartext HTTP traffic
+     by default, which fails that loopback fetch with
+     "java.io.IOException: Cleartext HTTP traffic to 127.0.0.1 not permitted",
+     and playback never starts on any device build without this config.
+
+     The exception below is loopback-only: the request never leaves the
+     device, so this does not weaken the app's no-network privacy invariant
+     (see test/privacy/). The base-config explicitly keeps cleartext denied
+     for every other domain, preserving the default-deny posture.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">127.0.0.1</domain>
+        <domain includeSubdomains="false">localhost</domain>
+    </domain-config>
+</network-security-config>

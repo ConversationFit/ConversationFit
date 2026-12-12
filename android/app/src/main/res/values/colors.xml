@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The app's indigo primary, behind the launcher glyph. -->
+    <color name="ic_launcher_background">#4A5A92</color>
+</resources>
