@@ -1,0 +1,21 @@
+Silero VAD model — provenance
+
+File:      silero_vad.onnx  (Silero VAD v5, spox-exported)
+Source:    https://github.com/snakers4/silero-vad
+Raw URL:   https://raw.githubusercontent.com/snakers4/silero-vad/master/src/silero_vad/data/silero_vad.onnx
+Path:      src/silero_vad/data/silero_vad.onnx  (branch: master)
+Size:      2,327,524 bytes
+SHA-256:   1a153a22f4509e292a94e67d6f9b85e8deb25b4988682b7e174c65279d8788e3
+License:   MIT (Silero VAD — "Published under permissive license (MIT), zero strings attached")
+
+Used by:   lib/features/stt/speech_region_detector.dart loads this asset via
+           flutter_onnxruntime for live speech gating and review transcription.
+           Bundled as a Flutter asset and loaded at runtime from the app.
+           The detector reads 16 kHz mono PCM without downloading the model.
+
+ONNX signature (Silero VAD v5):
+  inputs : input [1, 512] float32  (one 32 ms window @ 16 kHz; 256 samples @ 8 kHz)
+           state [2, 1, 128] float32 (combined LSTM state; zeros at start)
+           sr    scalar int64 (16000)
+  outputs: output [1, 1] float32 (speech probability 0..1)
+           stateN [2, 1, 128] float32 (feed as `state` for the next window)
