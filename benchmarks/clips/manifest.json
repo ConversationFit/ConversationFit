@@ -1,0 +1,51 @@
+{
+  "schema_version": "1",
+  "description": "STT benchmark clip set with reference transcripts and provenance. See README.md for clip preparation.",
+  "clips": [
+    {
+      "id": "quiet_01",
+      "path": "quiet_01.wav",
+      "reference": "Als Gregor Samsa eines Morgens aus unruhigen Träumen erwachte, fand er sich in seinem Bett zu einem ungeheueren Ungeziefer verwandelt.",
+      "channel": "quiet_room",
+      "source_url": "https://archive.org/download/verwandlung_mw_0811_librivox/verwandlung_01_kafka_64kb.mp3",
+      "license": "Public domain (LibriVox)",
+      "attribution": "Franz Kafka, Die Verwandlung; read by Markus Wachenheim (LibriVox). Segment 27.40-37.30 s of section 1, word-timestamp aligned; reference follows the published text (Projekt Gutenberg #22367)."
+    },
+    {
+      "id": "quiet_02",
+      "path": "quiet_02.wav",
+      "reference": "Da erbarmte sich Gott und schenkte ihm achtzehn Jahre. Der Esel ging getröstet weg und der Hund erschien.",
+      "channel": "quiet_room",
+      "source_url": "https://archive.org/download/grimm_maerchen_1_librivox/grimm_124_lebenszeit_64kb.mp3",
+      "license": "Public domain (LibriVox)",
+      "attribution": "Brüder Grimm, Die Lebenszeit (KHM 176); LibriVox multi-reader collection grimm_maerchen_1 (reader announced in-recording: Rainer). Segment 59.60-67.40 s. Reference follows the 1857 text (de.wikisource) in modern orthography ('ging' for 1857 'gieng')."
+    },
+    {
+      "id": "quiet_03",
+      "path": "quiet_03.wav",
+      "reference": "Vom Feuerlande bis weit über die nordamerikanischen Seen hinauf liegt der riesige Patient ausgestreckt, niedergeworfen von einem unerbittlichen Schicksale, welches kein Erbarmen kennt.",
+      "channel": "quiet_room",
+      "source_url": "https://archive.org/download/winnetou1_librivox/winnetou1_01_may_64kb.mp3",
+      "license": "Public domain (LibriVox)",
+      "attribution": "Karl May, Winnetou I, Einleitung; read by Gesine (LibriVox). Segment 68.60-80.60 s. Reference verified against the Karl-May-Gesellschaft edition (gr07, 1893)."
+    },
+    {
+      "id": "phone_01",
+      "path": "phone_01.wav",
+      "reference": "Als Gregor Samsa eines Morgens aus unruhigen Träumen erwachte, fand er sich in seinem Bett zu einem ungeheueren Ungeziefer verwandelt.",
+      "channel": "phone",
+      "source_url": "",
+      "license": "Public domain (derived from quiet_01)",
+      "attribution": "Derived from quiet_01 via the phone-channel ffmpeg recipe in tools/fetch_benchmark_clips.sh (8 kHz, 300-3400 Hz band-limit, 4:1 compression). Same reference transcript as quiet_01."
+    },
+    {
+      "id": "restaurant_01",
+      "path": "restaurant_01.wav",
+      "reference": "Da erbarmte sich Gott und schenkte ihm achtzehn Jahre. Der Esel ging getröstet weg und der Hund erschien.",
+      "channel": "restaurant",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Restaurant_ambience.ogg",
+      "license": "Public domain (derived; ambience: public domain, Wikimedia Commons)",
+      "attribution": "quiet_02 mixed with Wikimedia Commons 'File:Restaurant ambience.ogg' at -10 dB per the restaurant recipe in tools/fetch_benchmark_clips.sh. Same reference transcript as quiet_02."
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "schema_version": "1",
+  "description": "Synthetic far-field derivations of the public quiet_room QA clips. Regenerate with `dart run tools/make_farfield_clips.dart`.",
+  "generator": "tools/make_farfield_clips.dart",
+  "target_p95_dbfs": -41.0,
+  "pad_seconds": 12.0,
+  "clips": [
+    {
+      "file": "quiet_01_mild.wav",
+      "clip": "quiet_01",
+      "condition": "mild",
+      "reference": "Als Gregor Samsa eines Morgens aus unruhigen Träumen erwachte, fand er sich in seinem Bett zu einem ungeheueren Ungeziefer verwandelt.",
+      "rt60_s": 0.3,
+      "snr_db": 16.0,
+      "p95_dbfs": -41.0,
+      "derived_from": "quiet_01.wav",
+      "license": "Public domain (LibriVox)"
+    },
+    {
+      "file": "quiet_01_room.wav",
+      "clip": "quiet_01",
+      "condition": "room",
+      "reference": "Als Gregor Samsa eines Morgens aus unruhigen Träumen erwachte, fand er sich in seinem Bett zu einem ungeheueren Ungeziefer verwandelt.",
+      "rt60_s": 0.45,
+      "snr_db": 10.0,
+      "p95_dbfs": -41.0,
+      "derived_from": "quiet_01.wav",
+      "license": "Public domain (LibriVox)"
+    },
+    {
+      "file": "quiet_01_hard.wav",
+      "clip": "quiet_01",
+      "condition": "hard",
+      "reference": "Als Gregor Samsa eines Morgens aus unruhigen Träumen erwachte, fand er sich in seinem Bett zu einem ungeheueren Ungeziefer verwandelt.",
+      "rt60_s": 0.65,
+      "snr_db": 6.0,
+      "p95_dbfs": -41.0,
+      "derived_from": "quiet_01.wav",
+      "license": "Public domain (LibriVox)"
+    },
+    {
+      "file": "quiet_02_mild.wav",
+      "clip": "quiet_02",
+      "condition": "mild",
+      "reference": "Da erbarmte sich Gott und schenkte ihm achtzehn Jahre. Der Esel ging getröstet weg und der Hund erschien.",
+      "rt60_s": 0.3,
+      "snr_db": 16.0,
+      "p95_dbfs": -41.0,
+      "derived_from": "quiet_02.wav",
+      "license": "Public domain (LibriVox)"
+    },
+    {
+      "file": "quiet_02_room.wav",
+      "clip": "quiet_02",
+      "condition": "room",
+      "reference": "Da erbarmte sich Gott und schenkte ihm achtzehn Jahre. Der Esel ging getröstet weg und der Hund erschien.",
+      "rt60_s": 0.45,
+      "snr_db": 10.0,
+      "p95_dbfs": -41.0,
+      "derived_from": "quiet_02.wav",
+      "license": "Public domain (LibriVox)"
+    },
+    {
+      "file": "quiet_02_hard.wav",
+      "clip": "quiet_02",
+      "condition": "hard",
+      "reference": "Da erbarmte sich Gott und schenkte ihm achtzehn Jahre. Der Esel ging getröstet weg und der Hund erschien.",
+      "rt60_s": 0.65,
+      "snr_db": 6.0,
+      "p95_dbfs": -41.0,
+      "derived_from": "quiet_02.wav",
+      "license": "Public domain (LibriVox)"
+    },
+    {
+      "file": "quiet_03_mild.wav",
+      "clip": "quiet_03",
+      "condition": "mild",
+      "reference": "Vom Feuerlande bis weit über die nordamerikanischen Seen hinauf liegt der riesige Patient ausgestreckt, niedergeworfen von einem unerbittlichen Schicksale, welches kein Erbarmen kennt.",
+      "rt60_s": 0.3,
+      "snr_db": 16.0,
+      "p95_dbfs": -41.0,
+      "derived_from": "quiet_03.wav",
+      "license": "Public domain (LibriVox)"
+    },
+    {
+      "file": "quiet_03_room.wav",
+      "clip": "quiet_03",
+      "condition": "room",
+      "reference": "Vom Feuerlande bis weit über die nordamerikanischen Seen hinauf liegt der riesige Patient ausgestreckt, niedergeworfen von einem unerbittlichen Schicksale, welches kein Erbarmen kennt.",
+      "rt60_s": 0.45,
+      "snr_db": 10.0,
+      "p95_dbfs": -41.0,
+      "derived_from": "quiet_03.wav",
+      "license": "Public domain (LibriVox)"
+    },
+    {
+      "file": "quiet_03_hard.wav",
+      "clip": "quiet_03",
+      "condition": "hard",
+      "reference": "Vom Feuerlande bis weit über die nordamerikanischen Seen hinauf liegt der riesige Patient ausgestreckt, niedergeworfen von einem unerbittlichen Schicksale, welches kein Erbarmen kennt.",
+      "rt60_s": 0.65,
+      "snr_db": 6.0,
+      "p95_dbfs": -41.0,
+      "derived_from": "quiet_03.wav",
+      "license": "Public domain (LibriVox)"
+    }
+  ]
+}

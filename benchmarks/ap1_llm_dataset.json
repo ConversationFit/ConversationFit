@@ -1,0 +1,28 @@
+{
+  "schema_version": "1",
+  "description": "Labelled German snippet set for the LLM benchmark. trouble=true means the speaker did not understand; trouble=false means they did. 11 of each class.",
+  "snippets": [
+    { "id": "s1-1", "transcript": "Was hast du gesagt? Ich habe das nicht verstanden.", "label": "trouble" },
+    { "id": "s1-2", "transcript": "Das Wetter ist heute schön.", "label": "ok" },
+    { "id": "s1-3", "transcript": "Hä? Kannst du das bitte wiederholen?", "label": "trouble" },
+    { "id": "s1-4", "transcript": "Ja, ich verstehe dich klar.", "label": "ok" },
+    { "id": "s1-5", "transcript": "Sorry, das war zu leise — ich konnte nichts hören.", "label": "trouble" },
+    { "id": "t-1",  "transcript": "Wie bitte? Ich verstehe dich nicht.", "label": "trouble" },
+    { "id": "t-2",  "transcript": "Was? Kannst du das nochmal sagen?", "label": "trouble" },
+    { "id": "t-3",  "transcript": "Sorry, was hast du gemeint?", "label": "trouble" },
+    { "id": "t-4",  "transcript": "Was sagst du? Ich höre dich kaum.", "label": "trouble" },
+    { "id": "t-5",  "transcript": "Hä? Wer hat das gesagt?", "label": "trouble" },
+    { "id": "t-6",  "transcript": "Ich kann dich nicht richtig hören.", "label": "trouble" },
+    { "id": "t-7",  "transcript": "Sorry, ich habe das letzte Wort verpasst.", "label": "trouble" },
+    { "id": "t-8",  "transcript": "Was meinst du damit? Ich habe es nicht verstanden.", "label": "trouble" },
+    { "id": "o-1",  "transcript": "Lass uns Mittagessen gehen.", "label": "ok" },
+    { "id": "o-2",  "transcript": "Vielen Dank für deine Hilfe.", "label": "ok" },
+    { "id": "o-3",  "transcript": "Das hört sich gut an.", "label": "ok" },
+    { "id": "o-4",  "transcript": "Wir treffen uns morgen um drei.", "label": "ok" },
+    { "id": "o-5",  "transcript": "Ich freue mich auf das Wochenende.", "label": "ok" },
+    { "id": "o-6",  "transcript": "Wann kommt der Bus?", "label": "ok" },
+    { "id": "o-7",  "transcript": "Schön dich zu sehen.", "label": "ok" },
+    { "id": "o-8",  "transcript": "Ich habe deinen Vorschlag gehört und stimme zu.", "label": "ok" },
+    { "id": "o-9",  "transcript": "Das ist eine gute Idee.", "label": "ok" }
+  ]
+}

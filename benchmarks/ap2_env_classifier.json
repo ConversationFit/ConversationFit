@@ -1,0 +1,635 @@
+{
+  "schema_version": "1",
+  "benchmark": "ap2_env_classifier",
+  "device": {
+    "model": "host-vm",
+    "os": "linux",
+    "app_version": "0.2.0-dev"
+  },
+  "trials_per_class": 10,
+  "classes": [
+    "Restaurant",
+    "Telefon",
+    "Gruppengespräch",
+    "sonstige"
+  ],
+  "confusion_matrix": {
+    "Restaurant": {
+      "Restaurant": 10,
+      "Telefon": 0,
+      "Gruppengespräch": 0,
+      "sonstige": 0
+    },
+    "Telefon": {
+      "Restaurant": 0,
+      "Telefon": 10,
+      "Gruppengespräch": 0,
+      "sonstige": 0
+    },
+    "Gruppengespräch": {
+      "Restaurant": 0,
+      "Telefon": 0,
+      "Gruppengespräch": 10,
+      "sonstige": 0
+    },
+    "sonstige": {
+      "Restaurant": 0,
+      "Telefon": 0,
+      "Gruppengespräch": 0,
+      "sonstige": 10
+    }
+  },
+  "per_clip": [
+    {
+      "expected": "Restaurant",
+      "predicted": "Restaurant",
+      "scene": "restaurantBabble",
+      "trial": 0
+    },
+    {
+      "expected": "Restaurant",
+      "predicted": "Restaurant",
+      "scene": "restaurantBabble",
+      "trial": 1
+    },
+    {
+      "expected": "Restaurant",
+      "predicted": "Restaurant",
+      "scene": "restaurantBabble",
+      "trial": 2
+    },
+    {
+      "expected": "Restaurant",
+      "predicted": "Restaurant",
+      "scene": "restaurantBabble",
+      "trial": 3
+    },
+    {
+      "expected": "Restaurant",
+      "predicted": "Restaurant",
+      "scene": "restaurantBabble",
+      "trial": 4
+    },
+    {
+      "expected": "Restaurant",
+      "predicted": "Restaurant",
+      "scene": "restaurantBabble",
+      "trial": 5
+    },
+    {
+      "expected": "Restaurant",
+      "predicted": "Restaurant",
+      "scene": "restaurantBabble",
+      "trial": 6
+    },
+    {
+      "expected": "Restaurant",
+      "predicted": "Restaurant",
+      "scene": "restaurantBabble",
+      "trial": 7
+    },
+    {
+      "expected": "Restaurant",
+      "predicted": "Restaurant",
+      "scene": "restaurantBabble",
+      "trial": 8
+    },
+    {
+      "expected": "Restaurant",
+      "predicted": "Restaurant",
+      "scene": "restaurantBabble",
+      "trial": 9
+    },
+    {
+      "expected": "Telefon",
+      "predicted": "Telefon",
+      "scene": "phone",
+      "trial": 0
+    },
+    {
+      "expected": "Telefon",
+      "predicted": "Telefon",
+      "scene": "phone",
+      "trial": 1
+    },
+    {
+      "expected": "Telefon",
+      "predicted": "Telefon",
+      "scene": "phone",
+      "trial": 2
+    },
+    {
+      "expected": "Telefon",
+      "predicted": "Telefon",
+      "scene": "phone",
+      "trial": 3
+    },
+    {
+      "expected": "Telefon",
+      "predicted": "Telefon",
+      "scene": "phone",
+      "trial": 4
+    },
+    {
+      "expected": "Telefon",
+      "predicted": "Telefon",
+      "scene": "phone",
+      "trial": 5
+    },
+    {
+      "expected": "Telefon",
+      "predicted": "Telefon",
+      "scene": "phone",
+      "trial": 6
+    },
+    {
+      "expected": "Telefon",
+      "predicted": "Telefon",
+      "scene": "phone",
+      "trial": 7
+    },
+    {
+      "expected": "Telefon",
+      "predicted": "Telefon",
+      "scene": "phone",
+      "trial": 8
+    },
+    {
+      "expected": "Telefon",
+      "predicted": "Telefon",
+      "scene": "phone",
+      "trial": 9
+    },
+    {
+      "expected": "Gruppengespräch",
+      "predicted": "Gruppengespräch",
+      "scene": "groupConversation",
+      "trial": 0
+    },
+    {
+      "expected": "Gruppengespräch",
+      "predicted": "Gruppengespräch",
+      "scene": "groupConversation",
+      "trial": 1
+    },
+    {
+      "expected": "Gruppengespräch",
+      "predicted": "Gruppengespräch",
+      "scene": "groupConversation",
+      "trial": 2
+    },
+    {
+      "expected": "Gruppengespräch",
+      "predicted": "Gruppengespräch",
+      "scene": "groupConversation",
+      "trial": 3
+    },
+    {
+      "expected": "Gruppengespräch",
+      "predicted": "Gruppengespräch",
+      "scene": "groupConversation",
+      "trial": 4
+    },
+    {
+      "expected": "Gruppengespräch",
+      "predicted": "Gruppengespräch",
+      "scene": "groupConversation",
+      "trial": 5
+    },
+    {
+      "expected": "Gruppengespräch",
+      "predicted": "Gruppengespräch",
+      "scene": "groupConversation",
+      "trial": 6
+    },
+    {
+      "expected": "Gruppengespräch",
+      "predicted": "Gruppengespräch",
+      "scene": "groupConversation",
+      "trial": 7
+    },
+    {
+      "expected": "Gruppengespräch",
+      "predicted": "Gruppengespräch",
+      "scene": "groupConversation",
+      "trial": 8
+    },
+    {
+      "expected": "Gruppengespräch",
+      "predicted": "Gruppengespräch",
+      "scene": "groupConversation",
+      "trial": 9
+    },
+    {
+      "expected": "sonstige",
+      "predicted": "sonstige",
+      "scene": "genericNoise",
+      "trial": 0
+    },
+    {
+      "expected": "sonstige",
+      "predicted": "sonstige",
+      "scene": "quiet",
+      "trial": 1
+    },
+    {
+      "expected": "sonstige",
+      "predicted": "sonstige",
+      "scene": "genericNoise",
+      "trial": 2
+    },
+    {
+      "expected": "sonstige",
+      "predicted": "sonstige",
+      "scene": "quiet",
+      "trial": 3
+    },
+    {
+      "expected": "sonstige",
+      "predicted": "sonstige",
+      "scene": "genericNoise",
+      "trial": 4
+    },
+    {
+      "expected": "sonstige",
+      "predicted": "sonstige",
+      "scene": "quiet",
+      "trial": 5
+    },
+    {
+      "expected": "sonstige",
+      "predicted": "sonstige",
+      "scene": "genericNoise",
+      "trial": 6
+    },
+    {
+      "expected": "sonstige",
+      "predicted": "sonstige",
+      "scene": "quiet",
+      "trial": 7
+    },
+    {
+      "expected": "sonstige",
+      "predicted": "sonstige",
+      "scene": "genericNoise",
+      "trial": 8
+    },
+    {
+      "expected": "sonstige",
+      "predicted": "sonstige",
+      "scene": "quiet",
+      "trial": 9
+    }
+  ],
+  "real_clips_informative": [
+    {
+      "id": "quiet_01",
+      "channel": "quiet_room",
+      "predicted": "Restaurant",
+      "scene": "restaurantBabble"
+    },
+    {
+      "id": "quiet_02",
+      "channel": "quiet_room",
+      "predicted": "Restaurant",
+      "scene": "restaurantBabble"
+    },
+    {
+      "id": "quiet_03",
+      "channel": "quiet_room",
+      "predicted": "Restaurant",
+      "scene": "restaurantBabble"
+    },
+    {
+      "id": "restaurant_01",
+      "channel": "restaurant",
+      "predicted": "Restaurant",
+      "scene": "restaurantBabble"
+    }
+  ],
+  "real_clips_note": "Foreground speech carries 4-8 Hz syllabic modulation, so speech-dominated clips read as Restaurant — the scene taxonomy targets ambient scenes. Scene classification on speech-pause segments (or foreground suppression) is the follow-on; no real-clip floor by design.",
+  "floor": ">=8/10 per class (synthetic, host-vm)",
+  "device_run": {
+    "schema_version": "1",
+    "benchmark": "ap2_env_classifier_device",
+    "device": {
+      "model": "ONEPLUS A6013",
+      "os": "android",
+      "os_version": "ONEPLUS A6013_41_211125",
+      "app_version": "0.2.0-dev"
+    },
+    "trials_per_class": 10,
+    "warmup_snippets": 2,
+    "p95_us": 12630,
+    "p50_us": 6537,
+    "budget_p95_us": 50000,
+    "confusion_matrix": {
+      "Restaurant": {
+        "Restaurant": 10,
+        "Telefon": 0,
+        "Gruppengespräch": 0,
+        "sonstige": 0
+      },
+      "Telefon": {
+        "Restaurant": 0,
+        "Telefon": 10,
+        "Gruppengespräch": 0,
+        "sonstige": 0
+      },
+      "Gruppengespräch": {
+        "Restaurant": 0,
+        "Telefon": 0,
+        "Gruppengespräch": 10,
+        "sonstige": 0
+      },
+      "sonstige": {
+        "Restaurant": 0,
+        "Telefon": 0,
+        "Gruppengespräch": 0,
+        "sonstige": 10
+      }
+    },
+    "per_clip": [
+      {
+        "expected": "Restaurant",
+        "predicted": "Restaurant",
+        "scene": "restaurantBabble",
+        "trial": 0,
+        "latency_us": 12221
+      },
+      {
+        "expected": "Restaurant",
+        "predicted": "Restaurant",
+        "scene": "restaurantBabble",
+        "trial": 1,
+        "latency_us": 12630
+      },
+      {
+        "expected": "Restaurant",
+        "predicted": "Restaurant",
+        "scene": "restaurantBabble",
+        "trial": 2,
+        "latency_us": 40553
+      },
+      {
+        "expected": "Restaurant",
+        "predicted": "Restaurant",
+        "scene": "restaurantBabble",
+        "trial": 3,
+        "latency_us": 6625
+      },
+      {
+        "expected": "Restaurant",
+        "predicted": "Restaurant",
+        "scene": "restaurantBabble",
+        "trial": 4,
+        "latency_us": 6505
+      },
+      {
+        "expected": "Restaurant",
+        "predicted": "Restaurant",
+        "scene": "restaurantBabble",
+        "trial": 5,
+        "latency_us": 5556
+      },
+      {
+        "expected": "Restaurant",
+        "predicted": "Restaurant",
+        "scene": "restaurantBabble",
+        "trial": 6,
+        "latency_us": 5529
+      },
+      {
+        "expected": "Restaurant",
+        "predicted": "Restaurant",
+        "scene": "restaurantBabble",
+        "trial": 7,
+        "latency_us": 5564
+      },
+      {
+        "expected": "Restaurant",
+        "predicted": "Restaurant",
+        "scene": "restaurantBabble",
+        "trial": 8,
+        "latency_us": 5601
+      },
+      {
+        "expected": "Restaurant",
+        "predicted": "Restaurant",
+        "scene": "restaurantBabble",
+        "trial": 9,
+        "latency_us": 5625
+      },
+      {
+        "expected": "Telefon",
+        "predicted": "Telefon",
+        "scene": "phone",
+        "trial": 0,
+        "latency_us": 6879
+      },
+      {
+        "expected": "Telefon",
+        "predicted": "Telefon",
+        "scene": "phone",
+        "trial": 1,
+        "latency_us": 6984
+      },
+      {
+        "expected": "Telefon",
+        "predicted": "Telefon",
+        "scene": "phone",
+        "trial": 2,
+        "latency_us": 6542
+      },
+      {
+        "expected": "Telefon",
+        "predicted": "Telefon",
+        "scene": "phone",
+        "trial": 3,
+        "latency_us": 6594
+      },
+      {
+        "expected": "Telefon",
+        "predicted": "Telefon",
+        "scene": "phone",
+        "trial": 4,
+        "latency_us": 5350
+      },
+      {
+        "expected": "Telefon",
+        "predicted": "Telefon",
+        "scene": "phone",
+        "trial": 5,
+        "latency_us": 5497
+      },
+      {
+        "expected": "Telefon",
+        "predicted": "Telefon",
+        "scene": "phone",
+        "trial": 6,
+        "latency_us": 6404
+      },
+      {
+        "expected": "Telefon",
+        "predicted": "Telefon",
+        "scene": "phone",
+        "trial": 7,
+        "latency_us": 6514
+      },
+      {
+        "expected": "Telefon",
+        "predicted": "Telefon",
+        "scene": "phone",
+        "trial": 8,
+        "latency_us": 6571
+      },
+      {
+        "expected": "Telefon",
+        "predicted": "Telefon",
+        "scene": "phone",
+        "trial": 9,
+        "latency_us": 5416
+      },
+      {
+        "expected": "Gruppengespräch",
+        "predicted": "Gruppengespräch",
+        "scene": "groupConversation",
+        "trial": 0,
+        "latency_us": 5641
+      },
+      {
+        "expected": "Gruppengespräch",
+        "predicted": "Gruppengespräch",
+        "scene": "groupConversation",
+        "trial": 1,
+        "latency_us": 7155
+      },
+      {
+        "expected": "Gruppengespräch",
+        "predicted": "Gruppengespräch",
+        "scene": "groupConversation",
+        "trial": 2,
+        "latency_us": 6724
+      },
+      {
+        "expected": "Gruppengespräch",
+        "predicted": "Gruppengespräch",
+        "scene": "groupConversation",
+        "trial": 3,
+        "latency_us": 5506
+      },
+      {
+        "expected": "Gruppengespräch",
+        "predicted": "Gruppengespräch",
+        "scene": "groupConversation",
+        "trial": 4,
+        "latency_us": 6539
+      },
+      {
+        "expected": "Gruppengespräch",
+        "predicted": "Gruppengespräch",
+        "scene": "groupConversation",
+        "trial": 5,
+        "latency_us": 6858
+      },
+      {
+        "expected": "Gruppengespräch",
+        "predicted": "Gruppengespräch",
+        "scene": "groupConversation",
+        "trial": 6,
+        "latency_us": 5503
+      },
+      {
+        "expected": "Gruppengespräch",
+        "predicted": "Gruppengespräch",
+        "scene": "groupConversation",
+        "trial": 7,
+        "latency_us": 6954
+      },
+      {
+        "expected": "Gruppengespräch",
+        "predicted": "Gruppengespräch",
+        "scene": "groupConversation",
+        "trial": 8,
+        "latency_us": 6973
+      },
+      {
+        "expected": "Gruppengespräch",
+        "predicted": "Gruppengespräch",
+        "scene": "groupConversation",
+        "trial": 9,
+        "latency_us": 5424
+      },
+      {
+        "expected": "sonstige",
+        "predicted": "sonstige",
+        "scene": "genericNoise",
+        "trial": 0,
+        "latency_us": 6885
+      },
+      {
+        "expected": "sonstige",
+        "predicted": "sonstige",
+        "scene": "quiet",
+        "trial": 1,
+        "latency_us": 5375
+      },
+      {
+        "expected": "sonstige",
+        "predicted": "sonstige",
+        "scene": "genericNoise",
+        "trial": 2,
+        "latency_us": 6652
+      },
+      {
+        "expected": "sonstige",
+        "predicted": "sonstige",
+        "scene": "quiet",
+        "trial": 3,
+        "latency_us": 6549
+      },
+      {
+        "expected": "sonstige",
+        "predicted": "sonstige",
+        "scene": "genericNoise",
+        "trial": 4,
+        "latency_us": 6532
+      },
+      {
+        "expected": "sonstige",
+        "predicted": "sonstige",
+        "scene": "quiet",
+        "trial": 5,
+        "latency_us": 6539
+      },
+      {
+        "expected": "sonstige",
+        "predicted": "sonstige",
+        "scene": "genericNoise",
+        "trial": 6,
+        "latency_us": 6443
+      },
+      {
+        "expected": "sonstige",
+        "predicted": "sonstige",
+        "scene": "quiet",
+        "trial": 7,
+        "latency_us": 6537
+      },
+      {
+        "expected": "sonstige",
+        "predicted": "sonstige",
+        "scene": "genericNoise",
+        "trial": 8,
+        "latency_us": 6348
+      },
+      {
+        "expected": "sonstige",
+        "predicted": "sonstige",
+        "scene": "quiet",
+        "trial": 9,
+        "latency_us": 6398
+      }
+    ]
+  }
+}

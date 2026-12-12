@@ -1,0 +1,26 @@
+{
+  "schema_version": "1",
+  "device": {
+    "model": "ONEPLUS A6013",
+    "os": "android",
+    "os_version": "ONEPLUS A6013_41_211125",
+    "app_version": "0.1.0"
+  },
+  "app_version": "0.1.0",
+  "snippets_count": 22,
+  "accuracy": 1.0,
+  "per_class": {
+    "trouble": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "ok": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "latency_ms_p50": 875,
+  "latency_ms_p95": 982
+}

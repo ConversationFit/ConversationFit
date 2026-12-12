@@ -1,0 +1,39 @@
+{
+  "schema_version": "1",
+  "benchmark": "ap2_learning",
+  "model": "pure-dart MLP 11-16-1 (ADR 0006)",
+  "device": {
+    "model": "host-vm",
+    "os": "linux",
+    "app_version": "0.2.0-dev"
+  },
+  "bootstrap": {
+    "samples": 2000,
+    "epochs": 30,
+    "loss_first": 0.5633806183902804,
+    "loss_last": 0.5010357239913039,
+    "train_ms": 115
+  },
+  "checkpoint_bytes": 4370,
+  "infer_us_per_sample": 1.033,
+  "device_run": {
+    "schema_version": "1",
+    "benchmark": "ap2_learning_device",
+    "model": "pure-dart MLP 12-16-1 (ADR 0006)",
+    "device": {
+      "model": "ONEPLUS A6013",
+      "os": "android",
+      "os_version": "ONEPLUS A6013_41_211125",
+      "app_version": "0.2.0-dev"
+    },
+    "bootstrap": {
+      "samples": 2000,
+      "epochs": 30,
+      "loss_first": 0.5671695452013693,
+      "loss_last": 0.5104669195680448,
+      "train_ms": 344
+    },
+    "checkpoint_bytes": 4509,
+    "infer_us_per_sample": 2.238
+  }
+}

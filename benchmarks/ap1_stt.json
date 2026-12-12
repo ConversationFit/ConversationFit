@@ -1,0 +1,138 @@
+{
+  "schema_version": "1",
+  "device": {
+    "model": "ONEPLUS A6013",
+    "os": "android",
+    "os_version": "ONEPLUS A6013_41_211125",
+    "app_version": "0.1.0"
+  },
+  "app_version": "0.1.0",
+  "clips": [
+    {
+      "id": "quiet_01",
+      "path": "quiet_01.wav",
+      "reference": "Als Gregor Samsa eines Morgens aus unruhigen Träumen erwachte, fand er sich in seinem Bett zu einem ungeheueren Ungeziefer verwandelt."
+    },
+    {
+      "id": "quiet_02",
+      "path": "quiet_02.wav",
+      "reference": "Da erbarmte sich Gott und schenkte ihm achtzehn Jahre. Der Esel ging getröstet weg und der Hund erschien."
+    },
+    {
+      "id": "quiet_03",
+      "path": "quiet_03.wav",
+      "reference": "Vom Feuerlande bis weit über die nordamerikanischen Seen hinauf liegt der riesige Patient ausgestreckt, niedergeworfen von einem unerbittlichen Schicksale, welches kein Erbarmen kennt."
+    },
+    {
+      "id": "phone_01",
+      "path": "phone_01.wav",
+      "reference": "Als Gregor Samsa eines Morgens aus unruhigen Träumen erwachte, fand er sich in seinem Bett zu einem ungeheueren Ungeziefer verwandelt."
+    },
+    {
+      "id": "restaurant_01",
+      "path": "restaurant_01.wav",
+      "reference": "Da erbarmte sich Gott und schenkte ihm achtzehn Jahre. Der Esel ging getröstet weg und der Hund erschien."
+    }
+  ],
+  "results": [
+    {
+      "model": "whisper-tiny",
+      "quantization": "fp16",
+      "wer": 0.36830917874396135,
+      "rtf": 0.4492618492618492,
+      "per_clip": [
+        {
+          "clip_id": "quiet_01",
+          "wer": 0.2,
+          "rtf": 0.45535353535353534
+        },
+        {
+          "clip_id": "quiet_02",
+          "wer": 0.5555555555555556,
+          "rtf": 0.5108974358974359
+        },
+        {
+          "clip_id": "quiet_03",
+          "wer": 0.13043478260869565,
+          "rtf": 0.35333333333333333
+        },
+        {
+          "clip_id": "phone_01",
+          "wer": 0.4,
+          "rtf": 0.41454545454545455
+        },
+        {
+          "clip_id": "restaurant_01",
+          "wer": 0.5555555555555556,
+          "rtf": 0.5121794871794871
+        }
+      ]
+    },
+    {
+      "model": "whisper-tiny",
+      "quantization": "q5_1",
+      "wer": 0.41700483091787444,
+      "rtf": 0.5000015928515928,
+      "per_clip": [
+        {
+          "clip_id": "quiet_01",
+          "wer": 0.35,
+          "rtf": 0.4793939393939394
+        },
+        {
+          "clip_id": "quiet_02",
+          "wer": 0.5555555555555556,
+          "rtf": 0.5778205128205128
+        },
+        {
+          "clip_id": "quiet_03",
+          "wer": 0.17391304347826086,
+          "rtf": 0.40241666666666664
+        },
+        {
+          "clip_id": "phone_01",
+          "wer": 0.45,
+          "rtf": 0.4705050505050505
+        },
+        {
+          "clip_id": "restaurant_01",
+          "wer": 0.5555555555555556,
+          "rtf": 0.5698717948717948
+        }
+      ]
+    },
+    {
+      "model": "whisper-tiny",
+      "quantization": "q8_0",
+      "wer": 0.37830917874396136,
+      "rtf": 0.4692162004662005,
+      "per_clip": [
+        {
+          "clip_id": "quiet_01",
+          "wer": 0.2,
+          "rtf": 0.45676767676767677
+        },
+        {
+          "clip_id": "quiet_02",
+          "wer": 0.5555555555555556,
+          "rtf": 0.5444871794871795
+        },
+        {
+          "clip_id": "quiet_03",
+          "wer": 0.13043478260869565,
+          "rtf": 0.3754166666666667
+        },
+        {
+          "clip_id": "phone_01",
+          "wer": 0.45,
+          "rtf": 0.42838383838383837
+        },
+        {
+          "clip_id": "restaurant_01",
+          "wer": 0.5555555555555556,
+          "rtf": 0.541025641025641
+        }
+      ]
+    }
+  ]
+}

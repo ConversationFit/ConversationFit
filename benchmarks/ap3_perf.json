@@ -1,0 +1,728 @@
+{
+  "schema_version": "1",
+  "benchmark": "ap3_perf",
+  "device": {
+    "model": "ONEPLUS A6013",
+    "os": "android",
+    "os_version": "11 (SDK 30)",
+    "app_version": "0.1.0"
+  },
+  "session": {
+    "duration_min": 34.5,
+    "workload": "production engine started; one full pipeline cycle (mic capture -> whisper-tiny STT -> Gemma 4 E2B trouble classification -> analysis -> encrypted store) triggered every 60 s; screen on",
+    "sample_interval_s": 30,
+    "samples": 69,
+    "sample_time_note": "t_s is seconds since the first sample; wall-clock times are not recorded"
+  },
+  "summary": {
+    "battery_temp_c_max": 35.4,
+    "battery_temp_c_avg": 34.83,
+    "xo_therm_c_max": 42.5,
+    "msm_therm_c_max": 47.727,
+    "battery_level_start": 100,
+    "battery_level_end": 100,
+    "app_cpu_pct_single_core_max": 615.0,
+    "app_cpu_pct_single_core_median": 9.6,
+    "app_pss_mb_max": 2181,
+    "app_pss_mb_median": 1971,
+    "target": "battery temperature < 40 C over >= 30 min continuous",
+    "pass": true
+  },
+  "caveats": [
+    "Device was AC-powered throughout; battery level rises and drain cannot be measured \u2014 charging also adds heat, so the thermal result is a conservative bound.",
+    "app_cpu_pct is the toybox top single-core convention (can exceed 100 on multi-core bursts; Gemma inference peaks use ~5-6 cores).",
+    "msm-therm is an SoC-adjacent board sensor that spikes during inference bursts; the <40 C acceptance metric is battery temperature (dumpsys battery), reported alongside xo-therm (skin proxy)."
+  ],
+  "samples_jsonl": [
+    {
+      "t_s": 0,
+      "battery_level": 100,
+      "battery_temp_dC": 337,
+      "ac_powered": "true",
+      "app_cpu_pct": "130",
+      "app_pss_kb": 2050690,
+      "xo_therm_mC": 36562,
+      "msm_therm_mC": 37135
+    },
+    {
+      "t_s": 31,
+      "battery_level": 100,
+      "battery_temp_dC": 338,
+      "ac_powered": "true",
+      "app_cpu_pct": "10.0",
+      "app_pss_kb": 2000927,
+      "xo_therm_mC": 38437,
+      "msm_therm_mC": 38333
+    },
+    {
+      "t_s": 63,
+      "battery_level": 100,
+      "battery_temp_dC": 338,
+      "ac_powered": "true",
+      "app_cpu_pct": "603",
+      "app_pss_kb": 2181647,
+      "xo_therm_mC": 37239,
+      "msm_therm_mC": 40813
+    },
+    {
+      "t_s": 94,
+      "battery_level": 100,
+      "battery_temp_dC": 340,
+      "ac_powered": "true",
+      "app_cpu_pct": "6.4",
+      "app_pss_kb": 2003709,
+      "xo_therm_mC": 38489,
+      "msm_therm_mC": 38281
+    },
+    {
+      "t_s": 125,
+      "battery_level": 100,
+      "battery_temp_dC": 340,
+      "ac_powered": "true",
+      "app_cpu_pct": "581",
+      "app_pss_kb": 2183768,
+      "xo_therm_mC": 37864,
+      "msm_therm_mC": 42674
+    },
+    {
+      "t_s": 156,
+      "battery_level": 100,
+      "battery_temp_dC": 341,
+      "ac_powered": "true",
+      "app_cpu_pct": "6.4",
+      "app_pss_kb": 2013057,
+      "xo_therm_mC": 38489,
+      "msm_therm_mC": 38333
+    },
+    {
+      "t_s": 187,
+      "battery_level": 100,
+      "battery_temp_dC": 341,
+      "ac_powered": "true",
+      "app_cpu_pct": "587",
+      "app_pss_kb": 2180953,
+      "xo_therm_mC": 38541,
+      "msm_therm_mC": 43779
+    },
+    {
+      "t_s": 218,
+      "battery_level": 100,
+      "battery_temp_dC": 343,
+      "ac_powered": "true",
+      "app_cpu_pct": "10.0",
+      "app_pss_kb": 2009687,
+      "xo_therm_mC": 38541,
+      "msm_therm_mC": 38385
+    },
+    {
+      "t_s": 249,
+      "battery_level": 100,
+      "battery_temp_dC": 342,
+      "ac_powered": "true",
+      "app_cpu_pct": "615",
+      "app_pss_kb": 2233623,
+      "xo_therm_mC": 39114,
+      "msm_therm_mC": 44651
+    },
+    {
+      "t_s": 280,
+      "battery_level": 100,
+      "battery_temp_dC": 343,
+      "ac_powered": "true",
+      "app_cpu_pct": "6.2",
+      "app_pss_kb": 2004889,
+      "xo_therm_mC": 38593,
+      "msm_therm_mC": 38437
+    },
+    {
+      "t_s": 311,
+      "battery_level": 100,
+      "battery_temp_dC": 343,
+      "ac_powered": "true",
+      "app_cpu_pct": "612",
+      "app_pss_kb": 2181471,
+      "xo_therm_mC": 39687,
+      "msm_therm_mC": 45519
+    },
+    {
+      "t_s": 342,
+      "battery_level": 100,
+      "battery_temp_dC": 345,
+      "ac_powered": "true",
+      "app_cpu_pct": "10.0",
+      "app_pss_kb": 2013563,
+      "xo_therm_mC": 38593,
+      "msm_therm_mC": 38385
+    },
+    {
+      "t_s": 373,
+      "battery_level": 100,
+      "battery_temp_dC": 343,
+      "ac_powered": "true",
+      "app_cpu_pct": "615",
+      "app_pss_kb": 2176073,
+      "xo_therm_mC": 40348,
+      "msm_therm_mC": 46363
+    },
+    {
+      "t_s": 404,
+      "battery_level": 100,
+      "battery_temp_dC": 344,
+      "ac_powered": "true",
+      "app_cpu_pct": "9.6",
+      "app_pss_kb": 2013035,
+      "xo_therm_mC": 38593,
+      "msm_therm_mC": 38437
+    },
+    {
+      "t_s": 435,
+      "battery_level": 100,
+      "battery_temp_dC": 344,
+      "ac_powered": "true",
+      "app_cpu_pct": "580",
+      "app_pss_kb": 2186767,
+      "xo_therm_mC": 40988,
+      "msm_therm_mC": 47207
+    },
+    {
+      "t_s": 467,
+      "battery_level": 100,
+      "battery_temp_dC": 345,
+      "ac_powered": "true",
+      "app_cpu_pct": "9.6",
+      "app_pss_kb": 2004619,
+      "xo_therm_mC": 38489,
+      "msm_therm_mC": 38333
+    },
+    {
+      "t_s": 498,
+      "battery_level": 100,
+      "battery_temp_dC": 344,
+      "ac_powered": "true",
+      "app_cpu_pct": "581",
+      "app_pss_kb": 2178026,
+      "xo_therm_mC": 41511,
+      "msm_therm_mC": 47727
+    },
+    {
+      "t_s": 529,
+      "battery_level": 100,
+      "battery_temp_dC": 346,
+      "ac_powered": "true",
+      "app_cpu_pct": "6.8",
+      "app_pss_kb": 2012385,
+      "xo_therm_mC": 38541,
+      "msm_therm_mC": 38437
+    },
+    {
+      "t_s": 560,
+      "battery_level": 100,
+      "battery_temp_dC": 345,
+      "ac_powered": "true",
+      "app_cpu_pct": "309",
+      "app_pss_kb": 2004670,
+      "xo_therm_mC": 41976,
+      "msm_therm_mC": 47532
+    },
+    {
+      "t_s": 591,
+      "battery_level": 100,
+      "battery_temp_dC": 347,
+      "ac_powered": "true",
+      "app_cpu_pct": "6.4",
+      "app_pss_kb": 2010586,
+      "xo_therm_mC": 38541,
+      "msm_therm_mC": 38489
+    },
+    {
+      "t_s": 622,
+      "battery_level": 100,
+      "battery_temp_dC": 346,
+      "ac_powered": "true",
+      "app_cpu_pct": "87.0",
+      "app_pss_kb": 2004030,
+      "xo_therm_mC": 42325,
+      "msm_therm_mC": 46038
+    },
+    {
+      "t_s": 653,
+      "battery_level": 100,
+      "battery_temp_dC": 348,
+      "ac_powered": "true",
+      "app_cpu_pct": "6.4",
+      "app_pss_kb": 2003518,
+      "xo_therm_mC": 38593,
+      "msm_therm_mC": 38489
+    },
+    {
+      "t_s": 684,
+      "battery_level": 100,
+      "battery_temp_dC": 347,
+      "ac_powered": "true",
+      "app_cpu_pct": "9.6",
+      "app_pss_kb": 2061342,
+      "xo_therm_mC": 42500,
+      "msm_therm_mC": 44825
+    },
+    {
+      "t_s": 715,
+      "battery_level": 100,
+      "battery_temp_dC": 348,
+      "ac_powered": "true",
+      "app_cpu_pct": "6.4",
+      "app_pss_kb": 2062230,
+      "xo_therm_mC": 38645,
+      "msm_therm_mC": 38489
+    },
+    {
+      "t_s": 746,
+      "battery_level": 100,
+      "battery_temp_dC": 348,
+      "ac_powered": "true",
+      "app_cpu_pct": "6.6",
+      "app_pss_kb": 2012218,
+      "xo_therm_mC": 39218,
+      "msm_therm_mC": 39218
+    },
+    {
+      "t_s": 777,
+      "battery_level": 100,
+      "battery_temp_dC": 347,
+      "ac_powered": "true",
+      "app_cpu_pct": "10.0",
+      "app_pss_kb": 2013777,
+      "xo_therm_mC": 37760,
+      "msm_therm_mC": 37864
+    },
+    {
+      "t_s": 808,
+      "battery_level": 100,
+      "battery_temp_dC": 346,
+      "ac_powered": "true",
+      "app_cpu_pct": "3.2",
+      "app_pss_kb": 2017545,
+      "xo_therm_mC": 41802,
+      "msm_therm_mC": 42500
+    },
+    {
+      "t_s": 839,
+      "battery_level": 100,
+      "battery_temp_dC": 348,
+      "ac_powered": "true",
+      "app_cpu_pct": "10.0",
+      "app_pss_kb": 2018858,
+      "xo_therm_mC": 38229,
+      "msm_therm_mC": 38177
+    },
+    {
+      "t_s": 870,
+      "battery_level": 100,
+      "battery_temp_dC": 347,
+      "ac_powered": "true",
+      "app_cpu_pct": "9.6",
+      "app_pss_kb": 2015015,
+      "xo_therm_mC": 41802,
+      "msm_therm_mC": 42093
+    },
+    {
+      "t_s": 901,
+      "battery_level": 100,
+      "battery_temp_dC": 348,
+      "ac_powered": "true",
+      "app_cpu_pct": "10.0",
+      "app_pss_kb": 2016288,
+      "xo_therm_mC": 38333,
+      "msm_therm_mC": 38281
+    },
+    {
+      "t_s": 933,
+      "battery_level": 100,
+      "battery_temp_dC": 348,
+      "ac_powered": "true",
+      "app_cpu_pct": "6.6",
+      "app_pss_kb": 2010418,
+      "xo_therm_mC": 41511,
+      "msm_therm_mC": 41627
+    },
+    {
+      "t_s": 964,
+      "battery_level": 100,
+      "battery_temp_dC": 349,
+      "ac_powered": "true",
+      "app_cpu_pct": "9.6",
+      "app_pss_kb": 2010492,
+      "xo_therm_mC": 38333,
+      "msm_therm_mC": 38281
+    },
+    {
+      "t_s": 995,
+      "battery_level": 100,
+      "battery_temp_dC": 348,
+      "ac_powered": "true",
+      "app_cpu_pct": "6.4",
+      "app_pss_kb": 2018590,
+      "xo_therm_mC": 41395,
+      "msm_therm_mC": 41337
+    },
+    {
+      "t_s": 1026,
+      "battery_level": 100,
+      "battery_temp_dC": 349,
+      "ac_powered": "true",
+      "app_cpu_pct": "6.4",
+      "app_pss_kb": 2019834,
+      "xo_therm_mC": 38385,
+      "msm_therm_mC": 38333
+    },
+    {
+      "t_s": 1057,
+      "battery_level": 100,
+      "battery_temp_dC": 349,
+      "ac_powered": "true",
+      "app_cpu_pct": "6.4",
+      "app_pss_kb": 2010953,
+      "xo_therm_mC": 41162,
+      "msm_therm_mC": 41046
+    },
+    {
+      "t_s": 1088,
+      "battery_level": 100,
+      "battery_temp_dC": 350,
+      "ac_powered": "true",
+      "app_cpu_pct": "6.4",
+      "app_pss_kb": 2012266,
+      "xo_therm_mC": 38541,
+      "msm_therm_mC": 38593
+    },
+    {
+      "t_s": 1119,
+      "battery_level": 100,
+      "battery_temp_dC": 350,
+      "ac_powered": "true",
+      "app_cpu_pct": "6.6",
+      "app_pss_kb": 2020814,
+      "xo_therm_mC": 41104,
+      "msm_therm_mC": 40813
+    },
+    {
+      "t_s": 1150,
+      "battery_level": 100,
+      "battery_temp_dC": 350,
+      "ac_powered": "true",
+      "app_cpu_pct": "6.6",
+      "app_pss_kb": 2022110,
+      "xo_therm_mC": 38437,
+      "msm_therm_mC": 38385
+    },
+    {
+      "t_s": 1181,
+      "battery_level": 100,
+      "battery_temp_dC": 350,
+      "ac_powered": "true",
+      "app_cpu_pct": "9.3",
+      "app_pss_kb": 2011406,
+      "xo_therm_mC": 40872,
+      "msm_therm_mC": 40581
+    },
+    {
+      "t_s": 1212,
+      "battery_level": 100,
+      "battery_temp_dC": 351,
+      "ac_powered": "true",
+      "app_cpu_pct": "3.2",
+      "app_pss_kb": 2013202,
+      "xo_therm_mC": 38437,
+      "msm_therm_mC": 38489
+    },
+    {
+      "t_s": 1243,
+      "battery_level": 100,
+      "battery_temp_dC": 352,
+      "ac_powered": "true",
+      "app_cpu_pct": "6.4",
+      "app_pss_kb": 2018754,
+      "xo_therm_mC": 40755,
+      "msm_therm_mC": 40523
+    },
+    {
+      "t_s": 1274,
+      "battery_level": 100,
+      "battery_temp_dC": 351,
+      "ac_powered": "true",
+      "app_cpu_pct": "6.4",
+      "app_pss_kb": 2020205,
+      "xo_therm_mC": 38489,
+      "msm_therm_mC": 38489
+    },
+    {
+      "t_s": 1305,
+      "battery_level": 100,
+      "battery_temp_dC": 352,
+      "ac_powered": "true",
+      "app_cpu_pct": "9.6",
+      "app_pss_kb": 2016345,
+      "xo_therm_mC": 40639,
+      "msm_therm_mC": 40348
+    },
+    {
+      "t_s": 1336,
+      "battery_level": 100,
+      "battery_temp_dC": 352,
+      "ac_powered": "true",
+      "app_cpu_pct": "6.4",
+      "app_pss_kb": 2017954,
+      "xo_therm_mC": 38541,
+      "msm_therm_mC": 38541
+    },
+    {
+      "t_s": 1368,
+      "battery_level": 100,
+      "battery_temp_dC": 353,
+      "ac_powered": "true",
+      "app_cpu_pct": "9.6",
+      "app_pss_kb": 2020811,
+      "xo_therm_mC": 40581,
+      "msm_therm_mC": 40348
+    },
+    {
+      "t_s": 1399,
+      "battery_level": 100,
+      "battery_temp_dC": 353,
+      "ac_powered": "true",
+      "app_cpu_pct": "9.3",
+      "app_pss_kb": 2021759,
+      "xo_therm_mC": 38593,
+      "msm_therm_mC": 38541
+    },
+    {
+      "t_s": 1430,
+      "battery_level": 100,
+      "battery_temp_dC": 354,
+      "ac_powered": "true",
+      "app_cpu_pct": "9.6",
+      "app_pss_kb": 2018344,
+      "xo_therm_mC": 40465,
+      "msm_therm_mC": 40174
+    },
+    {
+      "t_s": 1461,
+      "battery_level": 100,
+      "battery_temp_dC": 353,
+      "ac_powered": "true",
+      "app_cpu_pct": "9.3",
+      "app_pss_kb": 2019599,
+      "xo_therm_mC": 38593,
+      "msm_therm_mC": 38645
+    },
+    {
+      "t_s": 1492,
+      "battery_level": 100,
+      "battery_temp_dC": 353,
+      "ac_powered": "true",
+      "app_cpu_pct": "6.2",
+      "app_pss_kb": 2010547,
+      "xo_therm_mC": 39947,
+      "msm_therm_mC": 39687
+    },
+    {
+      "t_s": 1523,
+      "battery_level": 100,
+      "battery_temp_dC": 353,
+      "ac_powered": "true",
+      "app_cpu_pct": "383",
+      "app_pss_kb": 2188560,
+      "xo_therm_mC": 38489,
+      "msm_therm_mC": 39739
+    },
+    {
+      "t_s": 1554,
+      "battery_level": 100,
+      "battery_temp_dC": 354,
+      "ac_powered": "true",
+      "app_cpu_pct": "6.2",
+      "app_pss_kb": 2018439,
+      "xo_therm_mC": 40058,
+      "msm_therm_mC": 39843
+    },
+    {
+      "t_s": 1586,
+      "battery_level": 100,
+      "battery_temp_dC": 354,
+      "ac_powered": "true",
+      "app_cpu_pct": "596",
+      "app_pss_kb": 2182907,
+      "xo_therm_mC": 38802,
+      "msm_therm_mC": 41686
+    },
+    {
+      "t_s": 1617,
+      "battery_level": 100,
+      "battery_temp_dC": 354,
+      "ac_powered": "true",
+      "app_cpu_pct": "9.6",
+      "app_pss_kb": 2016431,
+      "xo_therm_mC": 39635,
+      "msm_therm_mC": 39479
+    },
+    {
+      "t_s": 1648,
+      "battery_level": 100,
+      "battery_temp_dC": 353,
+      "ac_powered": "true",
+      "app_cpu_pct": "609",
+      "app_pss_kb": 2192007,
+      "xo_therm_mC": 39114,
+      "msm_therm_mC": 42965
+    },
+    {
+      "t_s": 1679,
+      "battery_level": 100,
+      "battery_temp_dC": 353,
+      "ac_powered": "true",
+      "app_cpu_pct": "6.4",
+      "app_pss_kb": 2023477,
+      "xo_therm_mC": 39479,
+      "msm_therm_mC": 39322
+    },
+    {
+      "t_s": 1710,
+      "battery_level": 100,
+      "battery_temp_dC": 353,
+      "ac_powered": "true",
+      "app_cpu_pct": "455",
+      "app_pss_kb": 2182219,
+      "xo_therm_mC": 39479,
+      "msm_therm_mC": 43662
+    },
+    {
+      "t_s": 1741,
+      "battery_level": 100,
+      "battery_temp_dC": 353,
+      "ac_powered": "true",
+      "app_cpu_pct": "9.3",
+      "app_pss_kb": 2019323,
+      "xo_therm_mC": 39427,
+      "msm_therm_mC": 39270
+    },
+    {
+      "t_s": 1772,
+      "battery_level": 100,
+      "battery_temp_dC": 353,
+      "ac_powered": "true",
+      "app_cpu_pct": "15.1",
+      "app_pss_kb": 2011971,
+      "xo_therm_mC": 39791,
+      "msm_therm_mC": 42093
+    },
+    {
+      "t_s": 1804,
+      "battery_level": 100,
+      "battery_temp_dC": 353,
+      "ac_powered": "true",
+      "app_cpu_pct": "6.6",
+      "app_pss_kb": 2013427,
+      "xo_therm_mC": 38333,
+      "msm_therm_mC": 38333
+    },
+    {
+      "t_s": 1835,
+      "battery_level": 100,
+      "battery_temp_dC": 351,
+      "ac_powered": "true",
+      "app_cpu_pct": "6.6",
+      "app_pss_kb": 2022460,
+      "xo_therm_mC": 39791,
+      "msm_therm_mC": 41569
+    },
+    {
+      "t_s": 1866,
+      "battery_level": 100,
+      "battery_temp_dC": 352,
+      "ac_powered": "true",
+      "app_cpu_pct": "6.4",
+      "app_pss_kb": 2024195,
+      "xo_therm_mC": 38125,
+      "msm_therm_mC": 38281
+    },
+    {
+      "t_s": 1897,
+      "battery_level": 100,
+      "battery_temp_dC": 351,
+      "ac_powered": "true",
+      "app_cpu_pct": "6.6",
+      "app_pss_kb": 2019155,
+      "xo_therm_mC": 39687,
+      "msm_therm_mC": 40872
+    },
+    {
+      "t_s": 1928,
+      "battery_level": 100,
+      "battery_temp_dC": 351,
+      "ac_powered": "true",
+      "app_cpu_pct": "10.0",
+      "app_pss_kb": 2020823,
+      "xo_therm_mC": 37968,
+      "msm_therm_mC": 38125
+    },
+    {
+      "t_s": 1959,
+      "battery_level": 100,
+      "battery_temp_dC": 350,
+      "ac_powered": "true",
+      "app_cpu_pct": "615",
+      "app_pss_kb": 2192846,
+      "xo_therm_mC": 41104,
+      "msm_therm_mC": 47467
+    },
+    {
+      "t_s": 1990,
+      "battery_level": 100,
+      "battery_temp_dC": 352,
+      "ac_powered": "true",
+      "app_cpu_pct": "6.6",
+      "app_pss_kb": 2013878,
+      "xo_therm_mC": 38854,
+      "msm_therm_mC": 38854
+    },
+    {
+      "t_s": 2021,
+      "battery_level": 100,
+      "battery_temp_dC": 351,
+      "ac_powered": "true",
+      "app_cpu_pct": "6.6",
+      "app_pss_kb": 2022474,
+      "xo_therm_mC": 39791,
+      "msm_therm_mC": 40290
+    },
+    {
+      "t_s": 2052,
+      "battery_level": 100,
+      "battery_temp_dC": 351,
+      "ac_powered": "true",
+      "app_cpu_pct": "9.6",
+      "app_pss_kb": 2024242,
+      "xo_therm_mC": 38020,
+      "msm_therm_mC": 38072
+    },
+    {
+      "t_s": 2083,
+      "battery_level": 100,
+      "battery_temp_dC": 350,
+      "ac_powered": "true",
+      "app_cpu_pct": "10.0",
+      "app_pss_kb": 2021976,
+      "xo_therm_mC": 39322,
+      "msm_therm_mC": 39687
+    },
+    {
+      "t_s": 2114,
+      "battery_level": 100,
+      "battery_temp_dC": 350,
+      "ac_powered": "true",
+      "app_cpu_pct": "6.4",
+      "app_pss_kb": 2023814,
+      "xo_therm_mC": 37760,
+      "msm_therm_mC": 37864
+    }
+  ]
+}
